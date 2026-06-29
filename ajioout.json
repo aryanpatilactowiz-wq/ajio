@@ -1,0 +1,72 @@
+{
+    "brand_name": "Alpha Tribe",
+    "product_name": "Men Checked Regular Fit Shirt with Spread Collar",
+    "product_code": "703274841_brown",
+    "average_rating": 2.7,
+    "num_user_ratings": 45,
+    "price": 460,
+    "mrp": 2299,
+    "discount": "80% off",
+    "url": "https://www.ajio.com/alpha-tribe-men-checked-regular-fit-shirt-with-spread-collar/p/703274841_brown",
+    "color": "Brown",
+    "main_image": "https://assets.ajio.com/medias/sys_master/root1/20260402/OqNV/69ce51129e784a25d5b3b2c4/-473Wx593H-703274841-brown-MODEL.jpg",
+    "other_images": [
+        "https://assets.ajio.com/medias/sys_master/root1/20260402/OqNV/69ce51129e784a25d5b3b2e2/-78Wx98H-703274841-brown-MODEL.jpg",
+        "https://assets.ajio.com/medias/sys_master/root1/20260402/OqNV/69ce51129e784a25d5b3b2a1/-288Wx360H-703274841-brown-MODEL.jpg",
+        "https://assets.ajio.com/medias/sys_master/root1/20260402/OqNV/69ce51129e784a25d5b3b2c4/-473Wx593H-703274841-brown-MODEL.jpg",
+        "https://assets.ajio.com/medias/sys_master/root1/20260402/OqNV/69ce51129e784a25d5b3b21c/-1117Wx1400H-703274841-brown-MODEL.jpg",
+        "https://assets.ajio.com/medias/sys_master/root1/20260402/Qhlf/69ce51129e784a25d5b3b21d/-78Wx98H-703274841-brown-MODEL2.jpg",
+        "https://assets.ajio.com/medias/sys_master/root1/20260402/Qhlf/69ce51129e784a25d5b3b238/-473Wx593H-703274841-brown-MODEL2.jpg",
+        "https://assets.ajio.com/medias/sys_master/root1/20260402/Qhlf/69ce51129e784a25d5b3b260/-1117Wx1400H-703274841-brown-MODEL2.jpg"
+    ],
+    "product_details": {
+        "size_tip": "We recommend you buy a size larger",
+        "mood": "Casual",
+        "primary_color": "Brown",
+        "length": "Medium",
+        "package_contains": "1 shirt",
+        "wash_care": "Machine wash",
+        "fabric": "Cotton",
+        "sleeve": "Full-Length",
+        "sold_by": "Reliance Retail Limited, Tower-B, 7th Floor,IBC Knowledge Park,Bannerghatta Main Road,Bhavani Nagar, S.G. Palya,Bengaluru, Karnataka, India – 560029",
+        "net_qty": "1 N",
+        "marketed_by": "Reliance Retail Limited, Tower-B, 7th Floor,IBC Knowledge Park,Bannerghatta Main Road,Bhavani Nagar, S.G. Palya,Bengaluru, Karnataka, India – 560029",
+        "imported_by": "Reliance Retail Limited, Tower-B, 7th Floor,IBC Knowledge Park,Bannerghatta Main Road,Bhavani Nagar, S.G. Palya,Bengaluru, Karnataka, India – 560029",
+        "manufactured_by": "Reliance Retail Limited, Tower-B, 7th Floor,IBC Knowledge Park,Bannerghatta Main Road,Bhavani Nagar, S.G. Palya,Bengaluru, Karnataka, India – 560029",
+        "country_of_origin": "India",
+        "customer_care_address": "Tower-B, 7th Floor,IBC Knowledge Park,Bannerghatta Main Road,Bhavani Nagar, S.G. Palya,Bengaluru, Karnataka – 560029,Ph: 1800-889-9991,E-mail: customercare@ajio.com",
+        "commodity": "Men's Shirts",
+        "product_code": "703274841_brown",
+        "mrp": "Rs. 2,299.00 inclusive of all taxes(MRP changes as per size selection)"
+    },
+    "variants": [
+        {
+            "size": "M",
+            "product_code": "703274841003",
+            "price": 2299,
+            "discount": "80% off",
+            "selling_price": 460
+        },
+        {
+            "size": "L",
+            "product_code": "703274841002",
+            "price": 2299,
+            "discount": "80% off",
+            "selling_price": 460
+        },
+        {
+            "size": "XL",
+            "product_code": "703274841004",
+            "price": 2299,
+            "discount": "80% off",
+            "selling_price": 460
+        },
+        {
+            "size": "XXL",
+            "product_code": "703274841001",
+            "price": 2299,
+            "discount": "80% off",
+            "selling_price": 460
+        }
+    ]
+}
